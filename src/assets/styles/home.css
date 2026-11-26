@@ -1,0 +1,141 @@
+.home-wrapper {
+  background-color: #fcfbfd;
+}
+
+/* HERO */
+.hero-section {
+  background: linear-gradient(90deg, #0f766e, #2dd4bf);
+  clip-path: ellipse(130% 60% at 50% 40%);
+}
+
+.home-wrapper .swiper {
+  padding: 20px 0px;
+}
+
+.home-wrapper .swiper-pagination-bullet-active {
+  background-color: #fff;
+}
+
+.hero-title {
+  color: white;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.hero-text {
+  color: white;
+}
+
+.hero-btn {
+  background: white;
+  color: black;
+  border: none;
+}
+
+.hero-btn:hover,
+.hero-btn:active {
+  color: black !important;
+  background: #e4e4e4 !important;
+}
+
+/* HERO IMAGE BOX */
+.hero-img-box {
+  width: 100%;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.hero-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* DESKTOP */
+
+@media (min-width: 992px) {
+  .hero-img-box {
+    height: 300px;
+  }
+}
+
+/* SWIPER ARROWS */
+/* .swiper-button-prev,
+.swiper-button-next {
+  background: #1e7f78;
+  color: white !important;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.swiper-button-prev:after,
+.swiper-button-next:after {
+  font-size: 18px;
+} */
+
+/* CATEGORY */
+.home-wrapper .category-card {
+  width: 18rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.1s ease-in-out;
+}
+
+.home-wrapper .category-card:hover {
+  transform: scale(1.05);
+}
+
+.home-wrapper .card-img-top {
+  height: 170px;
+}
+
+/* FEATURE CARD */
+.home-wrapper .featured-card {
+  width: 19.1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.home-wrapper .featured-card-img {
+  background: #00a76f14;
+  border-radius: 8px;
+}
+
+/* ARRIVAL */
+.arrival-card {
+  width: 19.1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.arrival-card img {
+  height: 140px;
+  object-fit: contain;
+  background: #00a76f14;
+}
+
+/* TABLET */
+@media (min-width: 768px) {
+  .hero-section {
+    clip-path: ellipse(100% 60% at 50% 40%);
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 992px) {
+  .swiper {
+    padding: 40px 0px;
+  }
+
+  .hero-title {
+    font-size: 48px;
+  }
+}

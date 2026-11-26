@@ -1,0 +1,26 @@
+.contact-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info {
+  background: #f9fafb;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.contact-btn {
+  background: #1e7f78;
+  border: none;
+  padding: 10px 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .contact-info {
+    text-align: center;
+  }
+}

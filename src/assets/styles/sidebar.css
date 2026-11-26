@@ -1,0 +1,56 @@
+.sidebar {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* CATEGORY ACTIVE */
+
+.category-accordion .accordion-button:not(.collapsed) {
+  background: #1e7f78;
+  color: white;
+}
+
+/* SUB CATEGORY */
+
+.subcategory {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.active-sub {
+  background: #cce3d9;
+}
+
+/* FILTER ACCORDION */
+
+.filter-accordion .accordion-button {
+  background: white;
+  color: #111827;
+}
+
+.form-check-input:checked {
+  background-color: #22c55e;
+  border-color: #22c55e;
+}
+
+/* CLEAR BUTTON */
+
+.clear-btn {
+  width: 100%;
+  margin-top: 15px;
+  background: #1e7f78;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.mobile-sidebar {
+  width: 280px !important;
+}
+
+.mobile-sidebar .p-sidebar-content {
+  padding: 0;
+}

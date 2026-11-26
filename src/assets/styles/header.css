@@ -1,0 +1,195 @@
+
+.shop-header {
+  background: linear-gradient(180deg, #1e7f78, #176a65);
+  padding-top: 13.5px;
+  padding-bottom: 13.5px;
+}
+
+/* logo */
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.logo-icon {
+  font-size: 28px;
+}
+
+/* menu */
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: white;
+}
+
+.navbar-nav .nav-link:hover {
+  color: white;
+}
+
+.menu a,
+.menu button {
+  color: white;
+  margin: 0 18px;
+  font-weight: 500;
+  position: relative;
+  display: inline-block;
+  width: fit-content;
+}
+
+/* active underline */
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0px;
+  width: 100%;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* hover animation */
+.menu a:hover::after {
+  transform: scaleX(1);
+}
+
+/* active state */
+.menu a.active::after {
+  transform: scaleX(1);
+}
+
+/* mobile navbar toggler */
+.navbar-toggler {
+  padding: 4px 8px;
+  border: 1px solid #fff !important;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* mobile navbar toggler icon */
+.navbar-toggler-icon {
+  width: 1em;
+  height: 1em;
+  background-image: url(../images/png/mobile-navber-toggler-icon-removebg-preview.png);
+}
+
+/* Toggle (user name) */
+.user-toggle {
+  text-decoration: none !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+/* dropdown box */
+.user-dropdown-main .dropdown-menu {
+  border-radius: 12px;
+  /* width: 240px; */
+  border: 1px solid #e0e0e0;
+  padding: 0;
+}
+
+/* top user info */
+.user-info-item {
+  padding: 12px 15px;
+  margin: 0 !important;
+  border-bottom: 1px solid #eee;
+}
+
+/* remove bootstrap hover blue */
+.user-dropdown-main .dropdown-item:hover,
+.user-dropdown-main .dropdown-item:focus,
+.user-dropdown-main .dropdown-item:active {
+  background: none !important;
+  box-shadow: none !important;
+}
+
+/* spacing */
+.user-dropdown-main .dropdown-item {
+  padding: 10px 15px;
+}
+
+/* logout red */
+.user-dropdown-main .dropdown-item:last-child p {
+  color: #dc3545;
+}
+
+/* Top User Info (header part) */
+.user-dropdown .user-info {
+  padding: 14px;
+  background: linear-gradient(135deg, #2e5f5b, #3c8d86);
+  color: black;
+}
+
+/* Name */
+.user-dropdown .user-name {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Email */
+.user-dropdown .user-email {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Items */
+.user-dropdown .dropdown-item {
+  padding: 10px 15px;
+  color: #000 !important;
+  margin: 0 !important;
+  font-size: 14px;
+}
+
+/* Hover */
+.user-dropdown .dropdown-item:hover {
+  background-color: #f8f9fa !important;
+}
+
+/* Logout special */
+.user-dropdown .dropdown-item.logout {
+  color: #dc3545 !important;
+}
+
+.user-dropdown .dropdown-item.logout:hover {
+  background: none !important;
+}
+
+
+.user-dropdown .dropdown-item:hover,
+.user-dropdown .dropdown-item:focus,
+.user-dropdown .dropdown-item:active {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  background-image: none !important;
+}
+
+.user-dropdown .dropdown-item::after {
+  display: none !important;
+}
+
+.user-dropdown .dropdown-item::before {
+  display: none !important;
+}
+
+@media (max-width:991px) {
+.user-dropdown-main{
+  margin-top: 10px ;
+  display: flex ;
+  flex-direction: column ;
+  justify-content: center ;
+  align-items: center ;
+  gap: 10px ;
+}
+     .user-dropdown-main .dropdown-menu {
+        max-width: 275px;
+    }
+}
+
+
+
+
