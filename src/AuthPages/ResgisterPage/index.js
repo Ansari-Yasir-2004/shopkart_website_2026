@@ -12,7 +12,7 @@ const RegisterPage = () => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [number, setNumber] = useState("");
-  const [address, setAddress] = useState("");
+  // const [address, setAddress] = useState("");
   const [password, setPassword] = useState("");
   const [show, setShow] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -49,7 +49,7 @@ const RegisterPage = () => {
         email,
         number,
         password,
-        address,
+        // address,
       });
 
       console.log("register res =>", res);
@@ -74,12 +74,13 @@ const RegisterPage = () => {
         setEmail("");
         setNumber("");
         setPassword("");
-        setAddress("");
+        // setAddress("");
       } else {
         Swal.fire({
           icon: "error",
           title: "Registration Failed",
           text:
+            res?.data?.message?.message ||
             res?.data?.message ||
             res?.data?.error ||
             "Something went wrong",
@@ -160,7 +161,7 @@ const RegisterPage = () => {
             </div>
 
             {/* Address */}
-            <div className="input-box mb-3">
+            {/* <div className="input-box mb-3">
               <FaLocationArrow className="icon" />
               <Form.Control
                 className="mb-3"
@@ -169,7 +170,7 @@ const RegisterPage = () => {
                 value={address}
                 onChange={(e) => setAddress(e.target.value)}
               />
-            </div>
+            </div> */}
 
             <Button
               type="submit"
